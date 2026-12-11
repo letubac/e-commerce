@@ -17,7 +17,7 @@ spring:
   
   # Database Configuration
   datasource:
-    url: ${DB_URL:jdbc:postgresql://db.jgfatquykgtgwherpvvd.supabase.co:5432/postgres?sslmode=require}
+    url: ${DB_URL:jdbc:postgresql://aws-0-ap-northeast-2.pooler.supabase.com:5432/postgres?sslmode=require}
     username: ${DB_USER:postgres.jgfatquykgtgwherpvvd}
     password: ${DB_PASSWORD:Abcdef150899!}
     driver-class-name: org.postgresql.Driver
