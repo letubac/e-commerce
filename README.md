@@ -1,6 +1,6 @@
 # E-Commerce
 
-A comprehensive Spring Boot REST API backend for e-commerce platform with PostgreSQL, Redis caching, Kafka messaging, and WebSocket chat functionality.
+A comprehensive Spring Boot REST API backend for e-commerce platform with PostgreSQL, Redis caching, Kafka messaging, and WebSocket chat functionality. 
 
 ## Features
 
